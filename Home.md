@@ -29,7 +29,7 @@
 其余部分请参考 [NTE文档] (https://www.zbx1425.cn/nautilus/mtr-nte/)
 
 
-## MinecraftClient
+### MinecraftClient
 
 - 新增 `MinecraftClient.execute(run: Runnable): void` 在主线程中执行代码
 
