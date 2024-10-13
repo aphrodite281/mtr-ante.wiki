@@ -12,15 +12,12 @@
 
 - 新增 `entity.platform: boolean` 是否当作站台
 
-- 新增 `entity.schedules: Map<Long, List<Schedule>>` 用于读取到站信息,key 是站台 ID,value 是 Schedule 列表,有车站时包含整个车站的信息,没有车站时只包含最近的站台的信息
-
 - 新增 `entity.radius: int` 、 `entity.lower: int` 、 `entity.upper: int` 用于调整服务器端扫描周围站台的范围
 
 - 新增 `entity.ticks: int` 服务器每更新一次,此变量加 1
 
 - 新增 `entity.sendUpdateC2S(): void` 用于向服务器端同步更改(覆盖源数据,一直发送将很难在 `EyeCandy 屏幕`中调整设置)
-    或 `entity.sendUpdateC2S(cover: boolean): void` 当 cover 为 true 时,用客户端数据覆盖服务器端数据,为 false 时,仅更新 schedule 相关信息
-
+    
 - 新增 `entity.getBlockYRot(): float` 用于获取方块的 Y 轴旋转角度 角度制
 
 - 新增 `entity.getNodePos(pos: Vector3f, facing: float): Vector3f` 获取最近的轨道节点
