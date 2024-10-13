@@ -35,16 +35,6 @@
 - 新增 `MinecraftClient.getPlatformAt(pos: Vector3f, int radius, int lower, int upper): Platform` pos 处周围的站台信息
 
 
-### Schedule
-
-| 方法名 | 功能 |
-| ------------------------------ | ----------------------------------------------------- |
-| `schedule.arrivalMillis: Long` | 从 1970 年 1 月 1 日 00:00:00 UTC 到到达该站台的毫秒数 |
-| `schedule.trainCars` | 列车数 |
-| `schedule.routeId` | 线路 ID |
-| `schedule.currentStationIndex` | 当前站台索引,第一站是 0 |
-| `schedule.arrivalDiffMillis` | 到达该站台的剩余时间,单位为毫秒 |
-
 ### MTRClientData
 
 请注意,有时对 `Map<Long, Route>` 这样的map,你可能需要使用遍历来获取对应键值对,而不是用 `get(key: Long)` 方法。(可能被 JS 的数据精度所限制？我也不太清楚)
